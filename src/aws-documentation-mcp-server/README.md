@@ -1,4 +1,4 @@
-# AWS Documentation MCP Server
+src/aws-documentation-mcp-server/README.md# AWS Documentation MCP Server
 
 Model Context Protocol (MCP) server for AWS Documentation
 
